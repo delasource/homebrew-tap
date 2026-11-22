@@ -1,0 +1,18 @@
+# delasource Homebrew tap
+
+```sh
+brew install --cask delasource/tap/coral-calendar
+```
+
+## Casks
+
+| Cask | App |
+|---|---|
+| `coral-calendar` | **Coral Calendar** — native macOS calendar focused on the week view, with Google and Microsoft 365 accounts, todo lists with time boxing and an MCP server for AI assistants. macOS 15 or later. |
+
+Update with `brew upgrade --cask coral-calendar`. Remove with `brew uninstall --cask coral-calendar`
+(add `--zap` to also delete settings, caches and todo lists).
+
+The app downloads are attached to this repository's
+[releases](https://github.com/delasource/homebrew-tap/releases). They are signed with a
+Developer ID and notarized by Apple.
