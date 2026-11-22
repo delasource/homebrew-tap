@@ -1,7 +1,9 @@
 # delasource Homebrew tap
 
 ```sh
-brew install --cask delasource/tap/coral-calendar
+brew tap delasource/tap
+brew trust delasource/tap        # newer Homebrew versions only load trusted third-party taps
+brew install --cask coral-calendar
 ```
 
 ## Casks
