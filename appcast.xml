@@ -3,5 +3,19 @@
   <channel>
     <title>Coral Calendar</title>
     <language>en</language>
+    <item>
+      <title>Version 0.1.1</title>
+      <pubDate>Mon, 23 Nov 2026 21:37:24 +0000</pubDate>
+      <sparkle:version>0.1.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>What's new:</p>
+<ul>
+<li>Reminders for every event: pick a reminder in the event editor (also for read-only calendars).</li>
+<li>Your own reminders on Google and Microsoft 365 events organized by others now notify.</li>
+<li>In-app updates: Coral Calendar › Check for Updates… and Settings › General › Updates.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/delasource/homebrew-tap/releases/download/coral-calendar-0.1.1/CoralCalendar-0.1.1.dmg" type="application/octet-stream" sparkle:edSignature="1DeWt2V1IPJlKfKFehlm5ososivHTmOM+K9w/7662HIC6ZQu37SsAuQ56mgYjQ91qlnfY1MZG6wHViex6Wn1CQ==" length="4738383"/>
+    </item>
   </channel>
 </rss>
