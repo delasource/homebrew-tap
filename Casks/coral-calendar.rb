@@ -13,6 +13,8 @@ cask "coral-calendar" do
     strategy :github_releases
   end
 
+  # Updates itself (Sparkle, appcast.xml in this repository); `brew upgrade --greedy` still works.
+  auto_updates true
   depends_on macos: :sequoia
 
   app "Coral Calendar.app"
