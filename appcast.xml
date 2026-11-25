@@ -4,6 +4,20 @@
     <title>Coral Calendar</title>
     <language>en</language>
     <item>
+      <title>Version 0.2.0</title>
+      <pubDate>Wed, 25 Nov 2026 17:54:44 +0000</pubDate>
+      <sparkle:version>0.2.0</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>What's new:</p>
+<ul>
+<li>Two-way sync between todo lists and Apple Reminders: link each Reminders list to a new project, the inbox or an existing project (Settings › Todo).</li>
+<li>Completed reminders are imported as done tasks.</li>
+<li>Bin for deleted tasks: deleted tasks and sync conflicts land there and are kept for 30 days.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/delasource/homebrew-tap/releases/download/coral-calendar-0.2.0/CoralCalendar-0.2.0.dmg" type="application/octet-stream" sparkle:edSignature="JResHdP3pQdEerv0cVcteaoUypLS1BJBv19kHkocrFTzMcHlHNLC/lHg7+XMi7kLPxptN6sv6G0R/FLzG6UrBA==" length="4998124"/>
+    </item>
+    <item>
       <title>Version 0.1.1</title>
       <pubDate>Mon, 23 Nov 2026 21:37:24 +0000</pubDate>
       <sparkle:version>0.1.1</sparkle:version>
