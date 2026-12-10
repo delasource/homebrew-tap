@@ -1,6 +1,6 @@
 cask "coral-calendar" do
-  version "0.2.0"
-  sha256 "da282c5e7c8847b8f3dfc462fb64bd9ab8f369219916430891759192f2c32211"
+  version "0.2.1"
+  sha256 "30f4ef1e0e9679e02e314912bc9bf0039942e43acf38f3a4d6aaae443733ae27"
 
   url "https://github.com/delasource/homebrew-tap/releases/download/coral-calendar-#{version}/CoralCalendar-#{version}.dmg"
   name "Coral Calendar"

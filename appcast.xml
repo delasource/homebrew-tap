@@ -4,6 +4,20 @@
     <title>Coral Calendar</title>
     <language>en</language>
     <item>
+      <title>Version 0.2.1</title>
+      <pubDate>Thu, 10 Dec 2026 21:54:50 +0000</pubDate>
+      <sparkle:version>0.2.1</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>What's new:</p>
+<ul>
+<li>Drag and drop across weeks: while holding an event, ← → turn the week (⇧: a day) and the event can be dropped in the new week.</li>
+<li>Menu bar: shows only today's events (the day lasts until 1 am) and the app icon when none are left; a running event stays visible during its first half.</li>
+<li>Signing out removes the account's events from the disk right away; the data folder is private to your user.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/delasource/homebrew-tap/releases/download/coral-calendar-0.2.1/CoralCalendar-0.2.1.dmg" type="application/octet-stream" sparkle:edSignature="Ag5jz6rStji/ShIQoaGc+YzpSFCh0xbPVRORUQLkNOFiiHH83fuVmCvSrHk/cPdtojIOACyLKuM+LsOLFpfwAg==" length="5014642"/>
+    </item>
+    <item>
       <title>Version 0.2.0</title>
       <pubDate>Wed, 25 Nov 2026 17:54:44 +0000</pubDate>
       <sparkle:version>0.2.0</sparkle:version>
