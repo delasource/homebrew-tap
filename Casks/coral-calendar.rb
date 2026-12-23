@@ -15,7 +15,7 @@ cask "coral-calendar" do
 
   # Updates itself (Sparkle, appcast.xml in this repository); `brew upgrade --greedy` still works.
   auto_updates true
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Coral Calendar.app"
 
