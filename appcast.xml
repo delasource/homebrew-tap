@@ -4,6 +4,22 @@
     <title>Coral Calendar</title>
     <language>en</language>
     <item>
+      <title>Version 0.3.0</title>
+      <pubDate>Wed, 23 Dec 2026 22:34:01 +0000</pubDate>
+      <sparkle:version>0.3.0</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>What's new:</p>
+<ul>
+<li>Quick Add (+ button, ⇧⌘N for text, ⇧⌘M hold-to-speak voice): create events and tasks in natural language (English and German) using on-device Apple Intelligence and SpeechTranscriber, with configurable scope and default calendar/project (Settings › General › Quick Add).</li>
+<li>Configurable calendar sidebar (Settings › Sidebar): choose the appointment date range (0–14 days), filter to specific calendars, toggle all-day events, and show Today or all open tasks (optionally filtered by project).</li>
+<li>Right-click menu on events in Week and Month views: set reminder, move to another calendar, delete/unschedule, or Move to Later (finds the next free working-hours slot starting next Monday at 8:00).</li>
+<li>Smoother Week ↔ Month transition with crossfade and faster rendering.</li>
+<li>Requires macOS 26 (Tahoe) or later.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/delasource/homebrew-tap/releases/download/coral-calendar-0.3.0/CoralCalendar-0.3.0.dmg" type="application/octet-stream" sparkle:edSignature="zO24INec++aBDOsKczZSFt4XjmpIecoCjjYAo7SbdoSEXVh3XMLnWFHZjWsd4dFDrGXJApymOkS1fso81J4ZDA==" length="5350024"/>
+    </item>
+    <item>
       <title>Version 0.2.1</title>
       <pubDate>Thu, 10 Dec 2026 21:54:50 +0000</pubDate>
       <sparkle:version>0.2.1</sparkle:version>

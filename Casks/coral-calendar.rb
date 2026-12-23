@@ -1,6 +1,6 @@
 cask "coral-calendar" do
-  version "0.2.1"
-  sha256 "30f4ef1e0e9679e02e314912bc9bf0039942e43acf38f3a4d6aaae443733ae27"
+  version "0.3.0"
+  sha256 "bb0f84812d0cd3948e77a4230d2f7ccef82375728259e2029dd3178a2cdf7a24"
 
   url "https://github.com/delasource/homebrew-tap/releases/download/coral-calendar-#{version}/CoralCalendar-#{version}.dmg"
   name "Coral Calendar"
@@ -15,7 +15,7 @@ cask "coral-calendar" do
 
   # Updates itself (Sparkle, appcast.xml in this repository); `brew upgrade --greedy` still works.
   auto_updates true
-  depends_on macos: :sequoia
+  depends_on macos: ">= :tahoe"
 
   app "Coral Calendar.app"
 
