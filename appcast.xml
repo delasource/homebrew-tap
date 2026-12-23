@@ -4,6 +4,18 @@
     <title>Coral Calendar</title>
     <language>en</language>
     <item>
+      <title>Version 0.3.1</title>
+      <pubDate>Wed, 23 Dec 2026 23:13:03 +0000</pubDate>
+      <sparkle:version>0.3.1</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>What's new:</p>
+<ul>
+<li>Quick Add button placement option (Settings › General › Quick Add): choose between floating in the bottom-left corner or placing the + button in the top window toolbar next to Today.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/delasource/homebrew-tap/releases/download/coral-calendar-0.3.1/CoralCalendar-0.3.1.dmg" type="application/octet-stream" sparkle:edSignature="v+AZkdawSXIVyLZW4UPcLy0nvT31VmKMG/9Cn88Kcdfk1UbKOXay5dPlrWPgIvWgg7qm5PmlG56zyD0fJVuSAQ==" length="5401491"/>
+    </item>
+    <item>
       <title>Version 0.3.0</title>
       <pubDate>Wed, 23 Dec 2026 22:34:01 +0000</pubDate>
       <sparkle:version>0.3.0</sparkle:version>
